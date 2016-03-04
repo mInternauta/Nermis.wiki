@@ -17,6 +17,6 @@ Fixed services properties are:
 Watchers are the agents that monitor a service, they implement a communication protocol.
 Each Watcher has its individual properties that must be configured by the service for proper functioning.
 
-To see all a watchers properties: service -watcherprops <<Wacther>>
+To see all a watchers properties: service -watcherprops [Watcher Name]
 
 To see all avaliable watchers: service -watchers
