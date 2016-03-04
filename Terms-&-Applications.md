@@ -23,7 +23,7 @@ To see all avaliable watchers: service -watchers
 
 ## Applications
 
-# Nermis Service and CLI
+### Nermis Service and CLI
 The Nermis can work in service mode or CLI (Command Line Interface), to start the Nermis in service mode just pass the argument: --service
 
 ### Nermis Web Server
